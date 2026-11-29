@@ -44,7 +44,7 @@ Get AmzScope from your browser's official extension store:
 
 - **Chrome:** Coming Soon
 - **Firefox:** Coming Soon
-- **Edge:** Coming Soon
+- **Edge:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/amzscope-%E2%80%93-amazon-product/bjpaejbldooagbfedehmnhgokencgkim)
 
 ## Screenshots
 ![Amazon Bulk Tool Screenshot](https://raw.githubusercontent.com/BayHatter/AmzScope-Amazon-Product-Research-Profit-Analyzer/main/Screenshot_1.png)
