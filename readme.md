@@ -43,7 +43,7 @@ AmzScope is being made available for:
 Get AmzScope from your browser's official extension store:
 
 - **Chrome:** Coming Soon
-- **Firefox:** Coming Soon
+- **Firefox:** [Install from Firefox](https://addons.mozilla.org/en-GB/firefox/addon/amzscope-product-research/)
 - **Edge:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/amzscope-%E2%80%93-amazon-product/bjpaejbldooagbfedehmnhgokencgkim)
 
 ## Screenshots
